@@ -1,0 +1,20 @@
+{
+  "name": "lumibyte-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node dist/server.js",
+    "dev": "nodemon --watch src --exec \"node --experimental-specifier-resolution=node -r dotenv/config src/server.js\"",
+    "build": "echo 'No build step for backend'",
+    "prepare": "echo 'Run npm install in frontend separately'"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "express": "^4.18.2",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
